@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(220 15% 95%);
+  --accent: hsl(180 70% 50%);
+  --primary: hsl(240 70% 60%);
+  --surface: hsl(0 0% 100%);
+  --text-primary: hsl(220 15% 20%);
+  --text-secondary: hsl(220 15% 50%);
+}
+
+body {
+  color: var(--text-primary);
+  background: var(--background);
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Animation durations */
+.duration-base {
+  transition-duration: 200ms;
+}
+.duration-fast {
+  transition-duration: 100ms;
+}
+.duration-slow {
+  transition-duration: 300ms;
+}
+
+/* Transition timing */
+.ease-out {
+  transition-timing-function: ease-out;
+}
+
