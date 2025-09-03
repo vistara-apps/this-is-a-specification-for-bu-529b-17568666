@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: hsl(240 70% 60%);
+  --color-accent: hsl(180 70% 50%);
+  --color-bg: hsl(220 15% 95%);
+  --color-surface: hsl(0 0% 100%);
+  --color-text-primary: hsl(220 15% 20%);
+  --color-text-secondary: hsl(220 15% 50%);
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+}
+
+@layer components {
+  .container {
+    @apply max-w-screen-sm px-4 mx-auto;
+  }
+  
+  .btn {
+    @apply px-4 py-2 rounded-md font-medium transition-colors;
+  }
+  
+  .btn-primary {
+    @apply bg-primary text-white hover:bg-primary/90;
+  }
+  
+  .btn-small {
+    @apply px-3 py-1 text-sm;
+  }
+  
+  .card {
+    @apply bg-surface rounded-lg p-4 shadow-card;
+  }
+}
+
